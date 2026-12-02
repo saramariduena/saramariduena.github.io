@@ -93,9 +93,8 @@ TERMINOS_DEFECTO = [
     # Justicia y Estado electrónicos
     "notificación electrónica",
     "firma electrónica",
-    "documento electrónico",
-    "correo electrónico",
-    "expediente electrónico",
+    # ("correo electrónico" y "expediente electrónico" se excluyen: aparecen en
+    # casi todas las sentencias como datos de notificación)
     "medios telemáticos",
     "audiencia telemática",
     "teletrabajo",
@@ -116,13 +115,14 @@ DRY_RUN = os.environ.get("DRY_RUN", "").strip().lower() in ("1", "true", "si", "
 # resumen/descriptores oficiales, sin tildes y en minúsculas).
 RAICES_DIGITALES = [
     "datos personales", "habeas data", "autodeterminacion informativa", "derecho al olvido",
-    "biometric", "reconocimiento facial", "videovigilancia", "camaras de vigilancia",
-    "geolocalizacion", "redes sociales", "red social", "internet", "digital", "plataforma",
+    "datos crediticios", "biometric", "reconocimiento facial", "videovigilancia",
+    "geolocalizacion", "redes sociales", "red social", "internet", "digital",
     "facebook", "whatsapp", "tiktok", "instagram", "twitter", "youtube", "aplicacion movil",
-    "telefonia movil", "telecomunicacion", "inteligencia artificial", "algoritm",
-    "ciberseguridad", "ciber", "criptomoneda", "criptoactivo", "blockchain",
-    "comercio electronico", "electronic", "telematic", "teletrabajo", "informatic",
-    "interceptacion", "suplantacion de identidad", "software", "tecnolog", "dato",
+    "inteligencia artificial", "algoritm", "ciberseguridad", "ciberdelincuencia", "ciberdelito",
+    "ciberacoso", "criptomoneda", "criptoactivo", "blockchain", "comercio electronico",
+    "firma electronica", "notificacion electronica", "transmision electronica", "telematic",
+    "teletrabajo", "informatic", "interceptacion de comunicaciones", "suplantacion de identidad",
+    "software",
 ]
 
 
@@ -133,10 +133,7 @@ def _norm(texto: str) -> str:
 
 def clasificar(resumen: str, tipo: str) -> tuple[str, list[str]]:
     base = _norm(f"{resumen} {tipo}")
-    hallazgos = sorted({r for r in RAICES_DIGITALES if r != "dato" and re.search(re.escape(r), base)})
-    # "dato" solo (p. ej. "datos crediticios") cuenta si no hubo nada más específico
-    if not hallazgos and re.search(r"\bdatos?\b", base):
-        hallazgos = ["dato"]
+    hallazgos = sorted({r for r in RAICES_DIGITALES if r in base})
     return ("alta" if hallazgos else "baja"), hallazgos
 
 
@@ -221,7 +218,8 @@ def run() -> None:
     logger.info(f"Encontradas en ventana: {len(encontradas)} | nuevas: {len(nuevas)} (alta={len(alta)}, baja={len(baja)})")
 
     for s in alta:
-        logger.info(f"  [ALTA] {s['numero']} ({s.get('fecha')}) — {', '.join(s['terminos'])} — {s.get('resumen', '')[:150]}")
+        logger.info(f"  [ALTA] {s['numero']} ({s.get('fecha')}) — [{', '.join(s['descriptores_digitales'])}] — {s.get('resumen', '')[:200]}")
+    logger.info(f"  [BAJA] {', '.join(s['numero'] for s in baja)}")
 
     if DRY_RUN:
         DRY_RUN_FILE.write_text(json.dumps(
