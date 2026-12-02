@@ -18,10 +18,6 @@ on:
         description: "Prueba: no enviar correo ni guardar estado"
         type: boolean
         default: false
-  # Ejecución de prueba al empujar a la rama de desarrollo (siempre en DRY_RUN)
-  push:
-    branches: [claude/compassionate-meitner-2l8n6u]
-    paths: [monitor_digital.py, .github/workflows/monitor_digital.yml]
 
 concurrency:
   group: monitor-digital
@@ -52,7 +48,7 @@ jobs:
           NOTIFICATION_EMAILS: ${{ secrets.NOTIFICATION_EMAILS }}
           TERMINOS_BUSQUEDA: ${{ github.event.inputs.terminos || '' }}
           DIAS_VENTANA: ${{ github.event.inputs.dias_ventana || '120' }}
-          DRY_RUN: ${{ (github.event_name == 'push' || github.event.inputs.dry_run == 'true') && '1' || '' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '' }}
         run: python monitor_digital.py
 
       - name: Subir resultados de prueba
@@ -66,7 +62,7 @@ jobs:
           if-no-files-found: ignore
 
       - name: Guardar estado y bitácora
-        if: github.event_name != 'push' && github.event.inputs.dry_run != 'true'
+        if: github.event.inputs.dry_run != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
