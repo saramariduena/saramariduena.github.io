@@ -1,6 +1,6 @@
 # Sentencias de la Corte Constitucional de Colombia sobre derecho digital
 
-Última actualización: **3 de noviembre de 2026** — datos obtenidos
+Última actualización: **2 de diciembre de 2026** — datos obtenidos
 directamente del buscador oficial de Relatoría de la Corte Constitucional
 de Colombia (`corteconstitucional.gov.co/relatoria/buscador_new/`), vía
 GitHub Actions (`buscar_sentencias_ia_colombia.py` +
@@ -9,9 +9,10 @@ puntual por búsqueda externa sobre las coincidencias que el buscador
 oficial sí encontró pero que no se habían revisado, después de que se
 detectara que **T-184 de 2026** (un caso real de violencia digital) se
 había quedado fuera de la primera versión de este documento por no
-revisarse individualmente. Esta es la segunda actualización: la primera
-corrida fue el 27 de agosto de 2026; esta repite la búsqueda completa más
-de dos meses después para capturar sentencias nuevas.
+revisarse individualmente. Esta es la tercera actualización: la primera
+corrida fue el 27 de agosto de 2026, la segunda el 3 de noviembre de
+2026, y esta repite la búsqueda completa un mes después para capturar
+sentencias nuevas.
 
 ## Metodología y su límite
 
@@ -79,6 +80,22 @@ T-346-26 —esta con match en "chatgpt" y "algoritmo", la más prometedora—,
 T-348-26) no pudieron verificarse: parecen demasiado recientes para
 tener cobertura de prensa o resumen indexado todavía.
 
+**Cuarta corrida (2 de diciembre de 2026)** — mismos ~44 términos. Esta
+vez el total deduplicado casi se duplicó: **1911 sentencias únicas**
+(frente a 989 en agosto/noviembre), lo que sugiere que el buscador va
+indexando más histórico con el tiempo, no solo sentencias nuevas. De las
+~93 sentencias de 2026 encontradas, 36 tenían al menos un término
+específico no visto antes; de esas, se verificaron externamente 5 casos
+reales y se agregaron a las tablas por eje (T-158/26, T-322/26 y
+T-348/26 en violencia digital; T-008/26 en IA; T-131/26 en redes
+sociales). También se descartaron como falsos positivos **C-191/26**
+(estado de emergencia económica, no drones) y **C-219/26** (emergencia
+económica del sector minero, no IA); **C-257/26** probablemente sea la
+misma C-212/26 citada con otro número por una fuente de prensa — no se
+pudo confirmar como sentencia distinta, así que no se agrega por
+separado. El resto de las 36 coincidencias (varias C- y T- de 2026) queda
+sin verificar, ver la sección de pendientes.
+
 Igual que en Ecuador, la gran mayoría de las 989 coincidencias son falsos
 positivos: términos de uso cotidiano en cualquier proceso judicial hacen
 match masivamente sin que el caso trate sobre derecho digital. Los
@@ -123,6 +140,7 @@ específicos, que no se revisaron todas.
 | [T-323 de 2024](https://www.corteconstitucional.gov.co/relatoria/2024/T-323-24.htm) | 2024 | Un juez de segunda instancia usó ChatGPT para fundamentar una decisión sobre exoneración de copagos médicos de un niño con TEA. La Corte no prohibió el uso de IA generativa en la redacción de decisiones judiciales, pero advirtió sobre riesgos de alucinaciones y sesgos discriminatorios, y ordenó al Consejo Superior de la Judicatura divulgar en 4 meses una guía sobre el uso de IA generativa en la Rama Judicial. Es el precedente central de la región sobre IA y justicia. |
 | [T-067 de 2025](https://www.corteconstitucional.gov.co/relatoria/2025/T-067-25.htm) | 2025 | Un ciudadano (profesor Juan Carlos Upegui) pidió acceso al código fuente de CoronApp, la app de vigilancia epidemiológica del gobierno durante la pandemia. La Corte tuteló el derecho, revocó los fallos que negaron el amparo, y estableció que **la transparencia algorítmica es parte del derecho de acceso a la información pública**: las entidades estatales deben avanzar hacia código abierto, auditoría algorítmica y sistemas explicables. Precedente fundacional sobre transparencia de sistemas automatizados del Estado. |
 | [C-212 de 2026](https://www.corteconstitucional.gov.co/relatoria/2026/C-212-26.htm) | 2026 | Control de constitucionalidad del agravante penal del art. 296 del Código Penal (incorporado por la Ley 2502 de 2025), que aumenta la pena de falsedad personal (suplantación de identidad) cuando se comete usando inteligencia artificial. Se cuestionaba que la ley no define "IA", lo que abriría la puerta a interpretaciones arbitrarias; la Corte encontró parámetros técnicos y legales suficientes y avaló el agravante, citando estándares de la OCDE, UNESCO y el Reglamento europeo de IA. |
+| [T-008 de 2026](https://www.corteconstitucional.gov.co/relatoria/2026/T-008-26.htm) | 2026 | La Escuela Judicial Rodrigo Lara Bonilla usó IA generativa para calificar y excluir a más de mil aspirantes a jueces en un concurso; 8 tutelas acumuladas alegaban que los actos administrativos que resolvían los recursos habían sido redactados/motivados con esa IA. La Corte declaró improcedentes las tutelas: el uso de IA generativa en la motivación de actos administrativos no habilita automáticamente la intervención del juez de tutela, ese debate corresponde en principio a la jurisdicción contencioso-administrativa. |
 
 ### Protección de datos, habeas data y vigilancia
 
@@ -147,6 +165,7 @@ específicos, que no se revisaron todas.
 | [T-372 de 2023](https://www.corteconstitucional.gov.co/relatoria/2023/T-372-23.htm) | 2023 | Durante el Paro Nacional de 2021 en Cali, el Gobierno no informó con claridad sobre apagones de internet y el presunto uso de inhibidores de señal por la fuerza pública. La Corte determinó que esto violó la libertad de expresión, asociación y reunión, y fijó límites desde derechos humanos al uso estatal de tecnología para controlar comunicaciones en contextos de protesta social. |
 | [T-561 de 2023](https://www.corteconstitucional.gov.co/relatoria/2023/T-561-23.htm) | 2023 | Un usuario publicó en redes sociales un artículo que vinculaba a otra persona con la muerte de una joven en Bucaramanga, afectando su intimidad, buen nombre, honra y dignidad. La Corte resolvió la tensión entre libertad de expresión y protección de derechos fundamentales en publicaciones de redes sociales. |
 | [T-174 de 2026](https://www.corteconstitucional.gov.co/relatoria/2026/T-174-26.htm) | 2026 | La cuenta verificada de X de un usuario fue secuestrada en diciembre de 2023 (publicaciones maliciosas, cargos no autorizados a su tarjeta); la plataforma respondió suspendiéndola definitivamente. La Corte amparó su derecho de petición y exhortó al Congreso y a la Presidencia a crear mecanismos efectivos de diálogo entre usuarios y plataformas digitales, con participación de MinTIC, la CRC y la SIC. |
+| [T-131 de 2026](https://www.corteconstitucional.gov.co/relatoria/2026/T-131-26.htm) | 2026 | Un periodista fue suspendido de X por presunta suplantación de identidad. La Corte fijó que las acusaciones de suplantación requieren prueba fáctica: el juez constitucional debe examinar si hay elementos objetivos de que la cuenta generó confusión real sobre la identidad del titular, en vez de aceptar la "suplantación" como premisa concluyente o aplicar automáticamente los estándares de moderación de contenido. |
 
 ### Violencia digital, menores y contenido íntimo
 
@@ -156,6 +175,9 @@ específicos, que no se revisaron todas.
 | [T-245A de 2022](https://www.corteconstitucional.gov.co/relatoria/2022/T-245A-22.htm) | 2022 | Un padre demandó a la madre de su hijo menor por publicar imágenes del niño en una cuenta de redes sociales pública y asociada a una plataforma de contenido para adultos, buscando proteger intimidad, buen nombre, libre desarrollo de la personalidad y prevalencia de los derechos del niño. |
 | [T-249 de 2024](https://www.corteconstitucional.gov.co/relatoria/2024/T-249-24.htm) | 2024 | Protección de un menor víctima de acoso escolar y ciberacoso simultáneos; la Corte usó nombres ficticios en el fallo para proteger su privacidad. |
 | [T-184 de 2026](https://www.corteconstitucional.gov.co/relatoria/2026/T-184-26.htm) | 2026 | "Paola" grabó contenido íntimo con "Lucas" para difundirlo en redes bajo la condición de bloquearlo en Colombia; él lo difundió sin esa restricción y permitió que siguiera circulando. La Corte calificó la difusión no consentida de contenido íntimo como violencia digital/de género, fijó que el consentimiento es revocable, exhortó al Congreso a legislar y ordenó a la Defensoría del Pueblo y al MinTIC crear una guía de prevención digital. |
+| [T-158 de 2026](https://www.corteconstitucional.gov.co/relatoria/2026/T-158-26.htm) | 2026 | Caso "Daniela y Marcos" (nombres ficticios). La Corte revocó los fallos que negaron la tutela y la concedió, encontrando vulnerados los derechos a una vida libre de violencia, igualdad y no discriminación, y buen nombre/honra. Fijó que la libertad de expresión no ampara contenido dirigido a discriminar a mujeres o a cometer violencia de género digital, y que los ataques repetidos en redes deben analizarse como patrón, no de forma aislada. Volvió a exhortar al Congreso a legislar integralmente sobre violencia de género digital. |
+| [T-322 de 2026](https://www.corteconstitucional.gov.co/relatoria/2026/T-322-26.htm) | 2026 | Una mujer que produce contenido para adultos denunció que su expareja tomó videos íntimos de sus dispositivos y se los dio a su nueva pareja, quien amenazó con mostrárselos a su familia. La Corte ordenó eliminar los archivos (con declaración jurada de que no quedan copias), prohibió su difusión, remitió el caso a la Fiscalía (posible violación de datos personales, extorsión/constreñimiento ilegal), y reiteró el vacío de punibilidad para la difusión no consentida de contenido íntimo ya señalado en la T-184/26. |
+| [T-348 de 2026](https://www.corteconstitucional.gov.co/relatoria/2026/T-348-26.htm) | 2026 | Stephany Dayana Ortiz Tafur, gestora social de Arauca, fue atacada en Facebook por un creador de contenido con comentarios sexualizados y burlas sobre su cuerpo y supuestas cirugías estéticas. La Corte calificó esos ataques como violencia de género digital (distinta de la crítica legítima a su gestión pública, que sigue amparada), ordenó retirar 28 publicaciones en 48 horas, disculpas públicas y un curso sobre violencia de género digital, y constató que Facebook no tiene herramientas específicas para reportar este tipo de contenido. |
 
 ### Economía y comercio digital
 
@@ -170,13 +192,18 @@ específicos, que no se revisaron todas.
 - **T-234 de 2024**, **T-304 de 2023** — "internet de las cosas"; sin verificar.
 - **T-227 de 2025**, **T-203 de 2022**, **T-242 de 2022**, **T-260 de 2012**, **T-310 de 2022**, **T-342 de 2020**, **T-356 de 2021**, **T-362 de 2020** — combinaciones de "pornografía infantil" con otro término específico (ciberacoso, grooming, sexting, phishing, dron, suplantación de identidad); dado que T-184/26, T-280/22 y T-245A/22 confirmaron que este patrón sí puede señalar casos reales de violencia digital (no solo explotación sexual infantil), es plausible que algunas de estas también lo sean, pero no se verificaron individualmente.
 - Sentencias encontradas por "perfilamiento" en la segunda corrida (T-202-24, T-236-21, T-270-24 —nota: año probablemente mal capturado por un bug de parseo, revisar—, T-310-22, T-365-22, T-388-25, T-391-25, T-397-25, T-491-25, T-560-16, T-594-16) — no se verificó ninguna individualmente; "perfilamiento" es un concepto legítimo de habeas data (Ley 1581/2012) así que el patrón amerita revisión futura.
-- **De la tercera corrida (noviembre 2026), sin verificar**: T-186 de 2026, T-240 de 2026, T-281 de 2026, T-309 de 2026, T-332 de 2026, T-348 de 2026 (match en "inteligencia artificial"/"algoritmo"/"ciberacoso", demasiado recientes para tener cobertura de prensa indexada). **T-346 de 2026 es la más prometedora** de este grupo — hizo match con "chatgpt", "algoritmo" e "inteligencia artificial" a la vez (el mismo patrón que T-323/24), pero no se encontró ninguna fuente externa que la describa; podría ser un caso real sobre uso de IA generativa, o simplemente una sentencia que cita a la T-323/24 como precedente. Verificar en una próxima corrida cuando tenga más cobertura.
+- **De la tercera corrida (noviembre 2026), sin verificar**: T-186 de 2026, T-240 de 2026, T-281 de 2026, T-309 de 2026, T-332 de 2026 (match en "inteligencia artificial"/"algoritmo", demasiado recientes en ese momento para tener cobertura de prensa indexada).
+- **T-346 de 2026 sigue sin poder verificarse** pese a intentarlo en dos corridas (noviembre y diciembre) — hizo match con "chatgpt", "algoritmo" e "inteligencia artificial" a la vez (el mismo patrón que T-323/24), pero ninguna fuente externa la menciona todavía. Podría ser un caso real sobre IA generativa, o una sentencia que simplemente cita a la T-323/24. Revisar en una futura corrida.
+- **De la cuarta corrida (diciembre 2026), sin verificar**: C-030-26 (automatización), C-075-26 y T-362-26 (dron), C-167-26 y C-168-26 y T-240-26 (algoritmo), C-192-26 (comercio electrónico), T-032-26, T-132-26 y T-286-26 (automatización), T-069-26 (influencer), T-072-26, T-127-26, T-159-26, T-186-26, T-281-26, T-309-26, T-326-26 y T-332-26 (inteligencia artificial, sin más contexto), T-084-26 (ciberseguridad), T-123-26 y T-148-26 (aplicación móvil/comercio electrónico), T-202-26 y T-324-26 (pornografía infantil, sin otro término que lo respalde), T-241-26 (comercio electrónico/influencer), T-354-26 (geolocalización), T-379-26 (derecho al olvido/huella digital/IA/pornografía infantil — combinación de 4 términos específicos, candidata fuerte para la próxima corrida, pero no se encontró ninguna fuente que la describa).
 
 ## Pistas descartadas (verificadas pero no aplicables)
 
 - **T-500 de 2011** — "Apuestas en Línea S.A." es el nombre propio de la empresa concesionaria del juego de Chance en Bogotá/Cundinamarca: contrato de concesión, no regulación de apuestas/juego en internet.
 - **T-388 de 2013** y **T-762 de 2015** — sentencias que declaran y hacen seguimiento al Estado de Cosas Inconstitucional del sistema penitenciario y carcelario colombiano por hacinamiento; match incidental con varios términos, sin relación con derecho digital.
 - **T-760 de 2008** — sentencia histórica y extensa sobre el sistema de salud (unificación del POS); match incidental con "inteligencia artificial", "algoritmo" y "minería de datos" dado el tamaño y alcance del fallo.
+- **C-191 de 2026** — hizo match con "dron" e "inteligencia artificial", pero en realidad declaró exequible la declaratoria de estado de emergencia económica del Decreto 150 de 2026 (crisis financiera de empresas de servicios públicos) — sin relación con drones ni IA.
+- **C-219 de 2026** — hizo match con "inteligencia artificial", pero es una sentencia sobre emergencia económica en el sector minero, con inexequibilidad parcial — sin relación con IA.
+- **C-257 de 2026** — probablemente no es una sentencia distinta: la cobertura de prensa que la menciona junto a "inteligencia artificial" describe el mismo contenido que la C-212/26 (agravante penal por IA en falsedad personal, mismos argumentos de la OCDE/UNESCO/Reglamento europeo). No se pudo confirmar si es un número real y distinto o una cita de prensa con el número equivocado; no se agrega como entrada separada hasta aclararlo.
 
 ## Temas sin sentencia colombiana encontrada con estos términos
 
