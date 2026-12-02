@@ -225,6 +225,8 @@ def run() -> None:
         DRY_RUN_FILE.write_text(json.dumps(
             sorted(encontradas.values(), key=lambda s: (s["relevancia"] != "alta", s.get("numero", ""))),
             ensure_ascii=False, indent=2), encoding="utf-8")
+        for s in sorted(encontradas.values(), key=lambda s: (s["relevancia"] != "alta", s.get("numero", ""))):
+            print("ITEM " + json.dumps({k: s.get(k) for k in ("numero", "tipo", "fecha", "relevancia", "terminos", "resumen", "ficha_url")}, ensure_ascii=False), flush=True)
         logger.info(f"DRY_RUN: resultados en {DRY_RUN_FILE.name}; no se envía correo ni se guarda estado.")
         return
 
