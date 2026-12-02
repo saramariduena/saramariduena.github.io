@@ -1,0 +1,77 @@
+name: Monitor derecho digital — Corte Constitucional Ecuador
+
+on:
+  # Todos los días a las 08:17 hora Ecuador (13:17 UTC)
+  schedule:
+    - cron: "17 13 * * *"
+  workflow_dispatch:
+    inputs:
+      terminos:
+        description: "Términos separados por coma (vacío = lista por defecto de derecho digital)"
+        required: false
+        default: ""
+      dias_ventana:
+        description: "Días hacia atrás a revisar"
+        required: false
+        default: "120"
+      dry_run:
+        description: "Prueba: no enviar correo ni guardar estado"
+        type: boolean
+        default: false
+  # Ejecución de prueba al empujar a la rama de desarrollo (siempre en DRY_RUN)
+  push:
+    branches: [claude/compassionate-meitner-2l8n6u]
+    paths: [monitor_digital.py, .github/workflows/monitor_digital.yml]
+
+concurrency:
+  group: monitor-digital
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-22.04
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configurar Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar dependencias
+        run: pip install requests==2.32.3
+
+      - name: Ejecutar monitor de derecho digital
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          NOTIFICATION_EMAILS: ${{ secrets.NOTIFICATION_EMAILS }}
+          TERMINOS_BUSQUEDA: ${{ github.event.inputs.terminos || '' }}
+          DIAS_VENTANA: ${{ github.event.inputs.dias_ventana || '120' }}
+          DRY_RUN: ${{ (github.event_name == 'push' || github.event.inputs.dry_run == 'true') && '1' || '' }}
+        run: python monitor_digital.py
+
+      - name: Subir resultados de prueba
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sentencias-digitales
+          path: |
+            sentencias_digitales_dry_run.json
+            sentencias_digitales_detectadas.md
+          if-no-files-found: ignore
+
+      - name: Guardar estado y bitácora
+        if: github.event_name != 'push' && github.event.inputs.dry_run != 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add state_digital.json sentencias_digitales_detectadas.json sentencias_digitales_detectadas.md 2>/dev/null || true
+          git diff --staged --quiet && exit 0
+          git commit -m "chore: actualizar monitor de derecho digital [skip ci]"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push
