@@ -4,6 +4,8 @@ on:
   # Todos los días a las 08:17 hora Ecuador (13:17 UTC)
   schedule:
     - cron: "17 13 * * *"
+  push:
+    branches: [claude/compassionate-meitner-2l8n6u]
   workflow_dispatch:
     inputs:
       terminos:
@@ -48,7 +50,7 @@ jobs:
           NOTIFICATION_EMAILS: ${{ secrets.NOTIFICATION_EMAILS }}
           TERMINOS_BUSQUEDA: ${{ github.event.inputs.terminos || '' }}
           DIAS_VENTANA: ${{ github.event.inputs.dias_ventana || '120' }}
-          DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '' }}
+          DRY_RUN: ${{ (github.event_name == 'push' || github.event.inputs.dry_run == 'true') && '1' || '' }}
         run: python monitor_digital.py
 
       - name: Subir resultados de prueba
@@ -62,7 +64,7 @@ jobs:
           if-no-files-found: ignore
 
       - name: Guardar estado y bitácora
-        if: github.event.inputs.dry_run != 'true'
+        if: github.event_name != 'push' && github.event.inputs.dry_run != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
