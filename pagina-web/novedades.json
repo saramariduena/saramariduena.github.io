@@ -1,67 +1,67 @@
 {
-  "actualizado": "2026-12-07T21:11:04.211596+00:00",
-  "semana_inicio": "2026-12-01",
-  "semana_fin": "2026-12-07",
+  "actualizado": "2026-12-15T04:15:01.941683+00:00",
+  "semana_inicio": "2026-12-09",
+  "semana_fin": "2026-12-15",
   "noticias": [
     {
-      "titulo": "Gobernanza de Inteligencia Artificial, heterogénea y asimétrica en América Latina - DPL News",
-      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ1pnNzFtdmplSndxTFBBcElsMUpBbWVNMWtUQUZCZXF6MEJKdWpUSm9BalNxbWJUeWgyd1plSTF5M0w5ZWN5OHFRdWowSEVuMkpWRmJXWnYxZU1jRk9qamNESnpDQmdXTXlXRmsxLWxzaTR1c1pNOURXaVpmSUQ0ZzFtNEZBUG5ielNnWGZWMDk2WUVLNGljMy11a1FtS0hoS1pB?oc=5",
-      "fuente": "DPL News",
-      "fecha": "2026-12-07T21:04:25+00:00"
+      "titulo": "Cumbre del G20: comercio global y regulación de la IA, bajo análisis - La Gaceta",
+      "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc28waWs3c1RWcnlhZTNsd1lMbFBPdG11WFJpLUhqVmdrMS02WHVzb0lTVmtMcG4yTXluNmtMbklMYm4xM0M1R2hROE5OU2V3akZTUjM0c3BXdVk5anJQSVpWbEdmbjE5OEdiY3RJc09EdVFhZWJoVUcxNF9EdmVncS01cjNFV0I3TnJCc0hyVlFwM0dvMHVud0EyWU0zRl9CYUQ4WWlkYWQ3Z9IBrwFBVV95cUxPbXJjZm95ZnFFYXlPUk1KTmcyOFF0RGxPamJiYWZVckU4U0lZbGpoS0lKb2p5TnprdE5FUmlfaF9GVTAxRlpqNGJEZGJjbnlES1lJaXEwWkM1UWhsMVdrb0cyME14TlhibldyYUQ1RHJQTTJWUUtudGQ4cTEwd0YyRWZzNUFMU09Lb09WZkFNRE40WFA4UjhPWFlqLUIydGk2RVVFaExJSnZTazJ6bXU0?oc=5",
+      "fuente": "La Gaceta",
+      "fecha": "2026-12-15T04:01:43+00:00"
     },
     {
-      "titulo": "¿Quién gobierna nuestras vidas? Chileno y líderes de América Latina, el Caribe y Europa debatirán en Argentina sobre el poder de la inteligencia artificial - Revista De Frente",
-      "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNek9mNU92c1p6S1paNExFV0EwZU12MmJ6RjA4amN2VTExZXM2WFJmcUZWRlZZZVItMktLSGh1SHFiMm82M0RUVE14eGllblRNdWFocXJBUlhvOVZmN2x4aHRoeFVNcktMNkF5NlAyS2NqWXJXZlZpYlJzTWxEU2p3MjRRVUJYOHF6UFk5cDhVQzU2T0dFRGJiOUlSZnhyZklxUTRkYWRBdEMzakFRNG9wOEVsdWcyeHotSkxNN281YXhSTDRxX2otb0lJbUlBQUZMVUlrWG5VNkFKamU5bXRyclhTQzNNN0ZVRlVGN3ctYUpJUllwQ0xobHE5VmlVMVNCa0U1cjd6ek9LZ29uTTdOUzRB?oc=5",
-      "fuente": "Revista De Frente",
-      "fecha": "2026-12-07T21:01:08+00:00"
+      "titulo": "El oficio de cuestionar en la era de las respuestas - Economist & Jurist",
+      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdTJEcHoxMTBXd3hoTnFtU1lWeXdTWlNHTnAyb0R1dlVaSFR3Ykl0S3BSOU5lTWJzR1JVUkFLcGM5bVdQZHlLdVk5UTMydkR4V3ZIMmcwU3MtdGJPb08yNDZ5ZXdOWW9acWRjUEdvdVNOTUVwRWZkM0FxcHlLODJWUDVTdkVEM0FFVGFUc1NDbi1uaGFZMGEzVUFqNEhQdEVnNXMwWHFUeHE?oc=5",
+      "fuente": "Economist & Jurist",
+      "fecha": "2026-12-15T03:58:24+00:00"
     },
     {
-      "titulo": "EN CÁTEDRA INTERNACIONAL DE DERECHO CONSTITUCIONAL ABORDARÁN SOBRE EDUCACIÓN UNIVERSITARIA, DERECHOS FUNDAMENTALES Y LA INTELIGENCIA ARTIFICIAL | TC - TC | Portal Web",
-      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWmw0SnZ5c2VVT0VJSlFieVVVeUhSTDJoSVA1UmhQTzNBbGY2OFpyTEZoSlJ0YmdLQWJSWGZ1ZDVWQmxDTU0xTC1OSmJyZVBxRTV6eUg1X2FSNWt4VU9UQjFGTW10LXZUaFhQRUZqbjNlRkdjODVVMGh0eFZLYzNWa0tvRTdqVVJTdXFtMG9HY3FsUDhqazF5WUFlUzV5ek9DWWY5LXE1VzJLOTZQXzV1T1hoanpQTUE3U3c?oc=5",
-      "fuente": "TC | Portal Web",
-      "fecha": "2026-12-07T21:00:59+00:00"
+      "titulo": "Los líderes del G20 presionan a Trump para que controle la IA - Diario Libre",
+      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbi0zbUI0MlYxVXNiVHNac0NiM3pOOFlfQ3NQaDhvNWRLdEp6V2RWRlVGam9PUHRFaGNSZ0RBWDN2WWlxQlU4WHFQMThfSVQ1UnEybTBTVlY5eGR6YVFYRXVPSzMtNXB5V3FuV3V3V3JZeTk1VndPU3llVS0xX2k0aGRwWnJSS3NCZ3phSG4yM3Q0b05VdWg0dl9FV21VQUt2MTJOTlo2LW50Z2xXYXNHMTN2dEx4Vml0Y0J1NmI3bXgzU1HSAcgBQVVfeXFMTUFtelJoZnVCb3FqYUxJU0JRZHVxdU1QNm5nY0pjMUh1ZmF2UHZ1X3lfT215VG5FM3ZfQ2JCejRoTVB2T01Xa0ZzMzZFYlR5c2pIallnTGR1dllBajZGYWVHYURuQ2xjM3RnaDRLTk1PZGZvY25XV2s5RHVnZGNlbVVSYzh3c19feW1wREdSbzVGYUtRb08zLU1QMnF1cTVpYWNpdnFTMU5NU2F0ZHplYUNzSmRZTzMtR1o4RzdOMFFmODIzQmgzbnY?oc=5",
+      "fuente": "Diario Libre",
+      "fecha": "2026-12-15T01:35:00+00:00"
     },
     {
-      "titulo": "Quién decide sobre los riesgos residuales de la IA en la empresa: competencias y límites legales - Law & Trends",
-      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMHR3ZTRwTkpxcWYzYTduLXhoc3hfSkJ5N2pTU2lmbC1xQ3VuZEZfcG1aNnpRbVY2R0xJVVRmNmprRTFtV2ZSMXNqMkk3aTBUZFd4REFMVGRnUnpYdTZBMUg4ZVpFZDRuaEY4S2tUOE1ZclpzYnZ0eW5JZlZrWXZVNjh5MDRzLWw2WnBiOE1vbm9jNWRHdi1VelBEdENQQk1mc2dZSkRsRDJGNlZvcHN3Z2FtRTRIaXREZ2tpNC1CRi1XbnRFMFhRTWZtTjdER2QxdjRGZTF6YTFqRjFB?oc=5",
-      "fuente": "Law & Trends",
-      "fecha": "2026-12-07T19:53:00+00:00"
+      "titulo": "En América Latina y el Caribe, la tasa de homicidio entre niños, niñas y adolescentes es más de tres veces superiores al promedio mundial, según UNICEF - Unicef",
+      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRHdHWVVZdUVBdG9OeGlhRVNXLXRZZEQ5TGt3Tm1Ob29kZXM0RnU5VkZORHR5T0hMWDNCcG83SUF1M3UzVW85dWFBZWpSRmx2MExTMUxON1JoY21hQl96emtBUWFlbl82ZEFBa1BQMGVBMmNtMFFOSHJteTFZd25oUThPS3ZQUUxvbU5yenNRdndjbVV0azZ0empOWWx0Smp6U3FwUlhsOVpSZkwxSGxNdjNud3kybkxBRlhmWnFoMGE3c1pqQ05zcGdQWE9XZnIybG8ybkd4QlhUMVpiQXhZ?oc=5",
+      "fuente": "Unicef",
+      "fecha": "2026-12-15T00:11:15+00:00"
     },
     {
-      "titulo": "América Latina aprueba una agenda regional de inte... - https://inteligenciaargentina.ar/",
-      "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSlEwVUtVcHloOEIzSG1ZOEhsX2FMV3JRd1d5d1VTLWliMm12dVdUWm9peHRQUkJ1WlFfRmhYTFlOc3VkRkJZb29CQUNwTVZBTnFIRmFlRG54MXh2Y3UyYndMZHFpS2NySk4tOGNGdHROLXNVM0V2Z2RzRXg1WFBlcldfbGFvUEI2QVppQkpCV3gtMkFwcWRNcWtkb2lCd1c3d0NtV3JNWmhFdVczckluWlNWZm55Y19HZHFnd1ZUZmF4ZUFqamY2ZFR5NmtsOHVKeGc?oc=5",
-      "fuente": "https://inteligenciaargentina.ar/",
-      "fecha": "2026-12-07T19:07:55+00:00"
+      "titulo": "ISO 42001 e IA jurídica - Abogados.com.ar",
+      "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11MkctbklTbXA1dUpMTGJvUmRuYjJkdlI3UGx4UW5RSTZydEVBbVA0NER0SHhLa0FhQ183bzVVcGtreVJ0WWFCaS03XzJ4X2k5N3JDeTktbEpST3Rla3NBMVMzRUUwaVRTcEhzRWNkSkg?oc=5",
+      "fuente": "Abogados.com.ar",
+      "fecha": "2026-12-14T23:58:41+00:00"
     },
     {
-      "titulo": "Lyra: 5 tendencias de pagos con IA en LATAM para 2027 - El Ecosistema Startup",
-      "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc0ItbnF3dzR5WnR1RlVudHh5WndVLXdJNWtJMHBJVG5oaDdKVWVjS3JwSERBSHhqd3NrMmY5RWFIel9iQ2t3SFI5SVJ4dzhObnlNWVllemR6SkhtdlVhd1FtZng5Z0pjX1lnelRXMmxpc1otcGNIcWxJenBZSHFRMkFuM241ajV1eU5F?oc=5",
-      "fuente": "El Ecosistema Startup",
-      "fecha": "2026-12-07T19:06:33+00:00"
+      "titulo": "Noticias de Colombia, Ecuador y Perú. Noti Oriente [14 de diciembre de 2026] - ElOriente.com",
+      "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLVlvMm9QMlBTTHU2MThING11bWJRdy1YN2hGclkwTTNVbVVUVExud0VRRlhZazROZ3VCTnRsVm9hb0pYVERZVHNhOGU3ZGh4WG9yUDZWZ0o2RnhOejdTdzZoN2pCYzZCRTU1QUNLX0hWel95dHNuYllaLU9wejNCNWNCSHB5VElTSXltUDltbmJuSEs1dHB5TDItellmaVJOSDR6WlBKX0hrUjY2azhoanVyOA?oc=5",
+      "fuente": "ElOriente.com",
+      "fecha": "2026-12-14T23:55:56+00:00"
     },
     {
-      "titulo": "Alivio por el fenómeno de El Niño: cómo saber si usted calificará para diferir deudas y arriendos - El Universo",
-      "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZFNqUDEwMzI5bDFDUl9nZ3h2V2tueUNQRHIzdi04aWVhaFB6RjJPYlNKeGthNDhfSUlfbnhHZGRyUGhNdmVxUlNSQThNUkFBTk40Q0c0Y0s5dG1oTjRFd2lGN0lwY1M4NmxXWU0ybGdiUTFYbTI1ZnBmZ2pwVUVyakZZWHUwX1UzcGpQZmhLRk5fempfdThwdnY0MHJKM0U0QWlaNzM1UnVrcEtMVGNYWVJPSEM2QUx5RW5BdGJsWURtcFl6XzlLUFFMTlZSTVBEeDVUcVF0X003R1B5dVF3U3E2U2pyT3E3cmh30gH_AUFVX3lxTE44WXlvTnU2ZVJ4QzZodVJLSlZKS2w4alA3TzNYS01QSmowYXN6OWdVYTR6RklEanJNbDE0OVdCMDgxTmRKYWFRZXVGRGk3dDZoWlRfUlEwY0tBMFRmS3VNQjRNYmxaWHNvdmt0RWY0R0dRcjRxV05FSGxiWTNCcTNmQWtDRTNDRTdlTThialVhckZFZFc0SFo4YlljVU1LOXFDYjFWeE5NVDExTWotRzlUR2V3c0hQbGVRLWowdjVuenNtTUkyYTc2LUZnRW0wWThvcUZXTEZSeldsd2h1bE9XTGFkOVc4UDZlYTF5eXE0UFNrR0hVUjZtRjFFRzVwQQ?oc=5",
-      "fuente": "El Universo",
-      "fecha": "2026-12-07T19:00:00+00:00"
+      "titulo": "Prudencia.ai impulsa su expansión internacional con su entrada en México - Expansión",
+      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOXR1QV9hUi1HZTNjYzF6TDlHOTJBUE9KV3lsN1hIV0FheFlXajk1QnA5RmROZWNXbE9nQUtOdUw5ZEVlZGdzQVlrdEtRdldWLW9Kdmp2bEhiVk82MC00RDN4Q0hqSGNGMW1tZ3QwRUNNdF9WcVVqMVJqTlE5VFhVMU5sOGl3bXVfR2U5Vjlib3RHZ29ObURKWXFINjJ6NFR1OXVYOXVjcmZmSWlxTjFkSzYwMHdjbVo4Z1VmQzJESWtyMElBZlYyTG9QdEvSAcwBQVVfeXFMUDl0dUFfYVItR2UzY2Mxekw5RzkyQVBPSld5bDdYSFdBYXhZV2o5NUJwOUZkTmVjV2xPZ0FLTnVMOWRFZWRnc0FZa3RLUXZXVi1vSnZqdmxIYlZPNjAtNEQzeENIakhjRjFtbWd0MEVDTXRfVnFVajFSak5ROVRYVTFObDhpd211X0dlOVY5Ym90R2dvTm1ESllxSDYyejRUdTl1WDl1Y3JmZklpcU4xZEs2MDB3Y21aOGdVZkMyRElrcjBJQWZWMkxvUHRL?oc=5",
+      "fuente": "Expansión",
+      "fecha": "2026-12-14T23:04:13+00:00"
     },
     {
-      "titulo": "Las máquinas también se equivocan: por qué debatir puede empeorar las decisiones de la IA - Diario Río Negro",
-      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSS12RWtPQ3I4ZzBNeVYtd04zUW1HRG5pb1hEUXplY1NaZHVfbUpXUWJudEJaNDlmaFVVTzRoTkVFZDViZTdyNHhqVW96cGFBMzZnR21Hb25WNEtpWGVrZHVNOUZzNjVCd0lJUXV6Z1g3cERyenlfWmV6c2gtd1ozY3Zxd0wtb2ZoZlgwdC1maERYNVR4NTZQNmFOS2RYQ2FNVlhudEk2SVJfbjl1YnIybmlaSFBtUFplNXdGMEdFVVREc2NSNC1oeWlNdkpEcXfSAdcBQVVfeXFMTkVXckVOcjJTUncwQWRMUERTZEM2cldyWnJNeDdHX2E2cHJPcUV4THUtc0NrUVhubzMxdzN6VVJxbWdZVjhoLUNMZFpiN3FWdnlCbnpUT0lsNzJsdUtOXzN3MUMzTHhVbDBqTW52endSUWZHNlVrMXpCUjVjTUpBSHI5NHlVcGN5VENWMWlpcHRJWWNWakxOYTRRZmpzMkk2dmtmejdJVmRrNFNscVFCR1lWcGJXVm5nV0lQXy1OSTNDcjFIRXNDYXpUUGV5TmhJeVliT2lMd1U?oc=5",
-      "fuente": "Diario Río Negro",
-      "fecha": "2026-12-07T18:26:17+00:00"
+      "titulo": "Estafas digitales: ASFI evalúa nuevas medidas para proteger cuentas - Red Uno",
+      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZTRoeGZ2MDExdWlGdmZKclFjUmRCQ3FxYkVfaUpXV2tPZkZnVGhvU05MSzdVeHFMUkZLZmc3Z3ZvNnN0d2JJbGl3RGhaa1ZkeVFIamI1aGt6M2dHcjZyWVd5Q1MydllJay1oamVvb2s3YlBvMkVsOXdEWjA3RHVoSWpQbEdmR0dHZWR4ckVPRUtnWUVMQmRrQ01rdEppSGhLVTA4U3RmWEJRdFFXTEVtZWQ3RFE2Wmc?oc=5",
+      "fuente": "Red Uno",
+      "fecha": "2026-12-14T22:52:07+00:00"
     },
     {
-      "titulo": "El CGPJ advierte del exceso del derecho penal ante la responsabilidad penal de la inteligencia artificial - MONCLOA.COM",
-      "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMXRpejh3UTI4XzdzUUJsb0xITDN3ZDN3bUxkcWRLazl0Yk9DbkdaSTh3MTVwT2RhaDF3TDBCeHN0bnJoeWpNeVo4OGhaMzlZV3dyaF9EODRtOUFzdzJ4ZUw5b2EzcVJlQTlnSFlQRThnUHk4VHZxV0tZUGFuaGdpemlZaExOTGpfWVczTjhoRkMyZ00?oc=5",
-      "fuente": "MONCLOA.COM",
-      "fecha": "2026-12-07T18:12:42+00:00"
+      "titulo": "El crecimiento de la industria del gaming en Ecuador - El Mexicano",
+      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa2FtVlRZRjMyMVNiWGc1YXd1cFh6N2RKODlYeDRyU3h1SDlxckJqUVAydUU2LVhNN2tUOWh4S2tyZFZENlFUM0xJOFdQY0tXRF8yNDdBdXhDLXRJRWFoZkFBQ0xHVUdoLU9mUV9HVzZhSU44SHJFb2VfTEpMc0NuWmZJam13WlJ1Q0p4VUpfVEFPOEdCNklROFJlRFJINjBCbVE?oc=5",
+      "fuente": "El Mexicano",
+      "fecha": "2026-12-14T21:43:34+00:00"
     },
     {
-      "titulo": "CDMX emite en la BMV el primer Bono Rosa de América Latina - La Octava",
-      "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMVlsS0JVYXRpTGxaWEtmckplVW1wMnFtTXNwTTNHRkVuVmJfcUhudi00VGpabnN3N0pRSjBCN3BWMlBKX0hEMy1XWVUwM2ozUEQzZ2ZDMHRtejJ5NTRFcnp2NHlRbWZKT2NiOW8xY3VOZXk5TUVwcWJZQnpESG5zNldyYmlGSm5SRFowTkhCODItVkU?oc=5",
-      "fuente": "La Octava",
-      "fecha": "2026-12-07T18:00:02+00:00"
+      "titulo": "Trezor revela filtración de datos de otros 10.000 clientes - CriptoNoticias",
+      "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUlF3dVBlVUxZekhfaGhzYm9KT0VHeU9jUzcwU0hfN3hHUWxjSVB3REFXQ1lBbFJrbmpGVm1ldzBVMGRNYkQ2NFhPYzJxMkZiNzlIVUc3dEYxbTVlTUp1ZGM4Q2lEU0RYcUc4RzItNDBhY1ZuNjloUm53UlZHR05Va25aYm9xS2ZpRV80Tjl5VzhJR0dfejdTVWg5bw?oc=5",
+      "fuente": "CriptoNoticias",
+      "fecha": "2026-12-14T21:33:30+00:00"
     }
   ]
 }
