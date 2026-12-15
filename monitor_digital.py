@@ -16,7 +16,8 @@ Flujo:
          sentencia → el tema digital es sustantivo.
        - "baja": solo aparece en el texto completo → probable mención incidental.
   3. Compara contra state_digital.json y se queda solo con las nuevas.
-  4. Envía un correo SOLO si hay novedades (no envía correos "sin novedades").
+  4. Envía un correo SOLO si hay sentencias nuevas de relevancia alta. Las que
+     aún no tienen resumen oficial quedan pendientes y se reevalúan a diario.
   5. Agrega las nuevas a sentencias_digitales_detectadas.json / .md (bitácora).
 
 Variables de entorno:
@@ -230,19 +231,23 @@ def run() -> None:
         logger.info(f"DRY_RUN: resultados en {DRY_RUN_FILE.name}; no se envía correo ni se guarda estado.")
         return
 
-    if nuevas:
+    # Solo se reportan las de relevancia alta (el resumen oficial confirma el
+    # tema digital). Las que aún no tienen resumen oficial no se marcan como
+    # vistas: se vuelven a evaluar en cada ejecución hasta que la Corte lo
+    # publique. Las que tienen resumen y no son digitales se descartan.
+    if alta:
         from notifier import send_digital_alert
-        if send_digital_alert(alta, baja, primera_vez=primera_vez, ventana_dias=DIAS_VENTANA):
+        if send_digital_alert(alta, [], primera_vez=primera_vez, ventana_dias=DIAS_VENTANA):
             logger.info("Correo enviado.")
         else:
             logger.warning("No se pudo enviar el correo (¿faltan GMAIL_USER / GMAIL_APP_PASSWORD?).")
 
         hoy = datetime.now(ECU).strftime("%Y-%m-%d")
         historial = _load_json(LOG_JSON, [])
-        historial.extend({**s, "detectada": hoy} for s in nuevas)
+        historial.extend({**s, "detectada": hoy} for s in alta)
         escribir_bitacora(historial)
 
-    seen.update(encontradas.keys())
+    seen.update(k for k, s in encontradas.items() if s["relevancia"] == "alta" or (s.get("resumen") or "").strip())
     STATE_FILE.write_text(json.dumps(
         {"seen": sorted(seen), "last_run": datetime.now(ECU).isoformat(), "terminos_fallidos": fallidos},
         ensure_ascii=False, indent=2), encoding="utf-8")
