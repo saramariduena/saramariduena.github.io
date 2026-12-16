@@ -205,3 +205,89 @@ def send_error_alert(error_msg: str) -> None:
             server.sendmail(gmail_user, recipients, msg.as_string())
     except Exception as e:
         logger.error(f"No se pudo enviar alerta de error: {e}")
+
+
+def _tabla_digital(sentencias: list[dict], color: str) -> str:
+    from html import escape
+    filas = ""
+    for s in sentencias:
+        pdf = f' · <a href="{escape(s["pdf_url"])}">PDF</a>' if s.get("pdf_url") else ""
+        resumen = escape((s.get("resumen") or "Sin descriptores")[:300])
+        filas += f"""
+        <tr>
+          <td style="padding:8px;border:1px solid #ddd;font-weight:bold;white-space:nowrap;">
+            <a href="{escape(s.get('ficha_url', '#'))}" style="color:{color};">{escape(s.get('numero', '—'))}</a>{pdf}
+          </td>
+          <td style="padding:8px;border:1px solid #ddd;">{escape(s.get('fecha', '—'))}</td>
+          <td style="padding:8px;border:1px solid #ddd;">{escape(', '.join(s.get('terminos', [])))}</td>
+          <td style="padding:8px;border:1px solid #ddd;">{resumen}</td>
+        </tr>"""
+    return f"""
+      <table style="width:100%;border-collapse:collapse;background:white;font-size:14px;">
+        <thead><tr style="background:{color};color:white;">
+          <th style="padding:8px;text-align:left;">Sentencia</th>
+          <th style="padding:8px;text-align:left;">Decisión</th>
+          <th style="padding:8px;text-align:left;">Término(s)</th>
+          <th style="padding:8px;text-align:left;">Descriptores oficiales</th>
+        </tr></thead>
+        <tbody>{filas}</tbody>
+      </table>"""
+
+
+def send_digital_alert(alta: list[dict], baja: list[dict], primera_vez: bool = False, ventana_dias: int = 120) -> bool:
+    """Correo del monitor temático de derecho digital (monitor_digital.py)."""
+    gmail_user = os.environ.get("GMAIL_USER", "")
+    gmail_password = os.environ.get("GMAIL_APP_PASSWORD", "")
+    recipients = [r.strip() for r in os.environ.get("NOTIFICATION_EMAILS", gmail_user).split(",") if r.strip()]
+    if not gmail_user or not gmail_password or not recipients:
+        logger.error("GMAIL_USER, GMAIL_APP_PASSWORD o NOTIFICATION_EMAILS no configurados.")
+        return False
+
+    hoy = datetime.now(ECU).strftime('%d/%m/%Y')
+    intro = (f"Primera ejecución: se listan las sentencias de los últimos {ventana_dias} días."
+             if primera_vez else "Sentencias nuevas desde la última revisión.")
+    bloque_alta = (f"<h3>🔵 Relevancia alta ({len(alta)}) — el tema digital está en los descriptores oficiales</h3>"
+                   + _tabla_digital(alta, "#1a56db")) if alta else "<p>Sin sentencias de relevancia alta.</p>"
+    bloque_baja = (f"<h3 style='color:#6b7280;'>⚪ Relevancia baja ({len(baja)}) — solo mencionan el término en el texto</h3>"
+                   + _tabla_digital(baja, "#6b7280")) if baja else ""
+
+    html = f"""
+    <html><body style="font-family:Arial,sans-serif;color:#333;">
+      <div style="max-width:960px;margin:0 auto;padding:20px;">
+        <div style="background:#1a56db;color:white;padding:16px;border-radius:8px 8px 0 0;">
+          <h2 style="margin:0;">⚖️💻 Derecho digital — Corte Constitucional del Ecuador</h2>
+          <p style="margin:4px 0 0;">Monitor temático — {hoy}</p>
+        </div>
+        <div style="background:#f9fafb;padding:16px;border:1px solid #e5e7eb;">
+          <p>{intro}</p>
+          {bloque_alta}
+          {bloque_baja}
+        </div>
+        <div style="padding:12px;font-size:12px;color:#6b7280;">
+          Generado automáticamente por monitor_digital.py.
+        </div>
+      </div>
+    </body></html>"""
+
+    texto = [f"Derecho digital — Corte Constitucional Ecuador — {hoy}", intro, ""]
+    for etiqueta, grupo in (("ALTA", alta), ("BAJA", baja)):
+        for s in grupo:
+            texto.append(f"[{etiqueta}] {s.get('numero')} | {s.get('fecha')} | {', '.join(s.get('terminos', []))}")
+            texto.append(f"  {s.get('ficha_url', '')}")
+
+    msg = MIMEMultipart("alternative")
+    msg["Subject"] = f"⚖️💻 [{len(alta)} relevante(s), {len(baja)} posible(s)] Derecho digital — Corte Constitucional"
+    msg["From"] = gmail_user
+    msg["To"] = ", ".join(recipients)
+    msg.attach(MIMEText("\n".join(texto), "plain", "utf-8"))
+    msg.attach(MIMEText(html, "html", "utf-8"))
+
+    try:
+        with smtplib.SMTP_SSL("smtp.gmail.com", 465) as server:
+            server.login(gmail_user, gmail_password)
+            server.sendmail(gmail_user, recipients, msg.as_string())
+        logger.info(f"Alerta de derecho digital enviada a: {recipients}")
+        return True
+    except Exception as e:
+        logger.error(f"Error al enviar email: {e}")
+        return False
