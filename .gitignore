@@ -1,3 +1,4 @@
 __pycache__/
 *.pyc
 .env
+sentencias_digitales_dry_run.json
